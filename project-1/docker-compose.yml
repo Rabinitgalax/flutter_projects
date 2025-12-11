@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  # PostGIS Database
+  db:
+    image: postgis/postgis:15-3.3
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: rideshare_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  # Redis Cache
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+
+  # Backend API
+  api:
+    build:
+      context: .
+      dockerfile: src/backend/RideShare.WebApi/Dockerfile
+    environment:
+      - ConnectionStrings__DefaultConnection=Host=db;Database=rideshare_db;Username=admin;Password=password
+      - ConnectionStrings__Redis=redis:6379
+    ports:
+      - "5000:80"
+    depends_on:
+      - db
+      - redis
+
+  # Admin Panel
+  admin_panel:
+    build:
+      context: src/web/admin_panel
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+
+volumes:
+  postgres_data:

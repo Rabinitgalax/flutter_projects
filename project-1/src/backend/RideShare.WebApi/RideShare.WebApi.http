@@ -1,0 +1,6 @@
+@RideShare.WebApi_HostAddress = http://localhost:5034
+
+GET {{RideShare.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

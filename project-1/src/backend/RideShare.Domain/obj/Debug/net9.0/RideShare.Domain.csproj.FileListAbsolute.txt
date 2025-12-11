@@ -1,0 +1,12 @@
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\bin\Debug\net9.0\RideShare.Domain.deps.json
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\bin\Debug\net9.0\RideShare.Domain.dll
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\bin\Debug\net9.0\RideShare.Domain.pdb
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\RideShare.Domain.csproj.AssemblyReference.cache
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\RideShare.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\RideShare.Domain.AssemblyInfoInputs.cache
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\RideShare.Domain.AssemblyInfo.cs
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\RideShare.Domain.csproj.CoreCompileInputs.cache
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\RideShare.Domain.dll
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\refint\RideShare.Domain.dll
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\RideShare.Domain.pdb
+D:\my_personal\flutter\project-1\src\backend\RideShare.Domain\obj\Debug\net9.0\ref\RideShare.Domain.dll
